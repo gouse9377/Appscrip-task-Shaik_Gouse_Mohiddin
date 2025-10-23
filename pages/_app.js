@@ -1,5 +1,5 @@
-import "@/styles/globals.css";
-
-export default function App({ Component, pageProps }) {
+// pages/_app.js
+// Removed the ProductList.css import
+export default function MyApp({ Component, pageProps }) {
   return <Component {...pageProps} />;
 }
